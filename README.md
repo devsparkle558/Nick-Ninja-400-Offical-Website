@@ -41,7 +41,7 @@ Package Manager: npm (v8+) or yarn
 2. Installation
 
 # Clone the private repository
-git clone [https://github.com/devsparkle558/nick-ninja-400-platform.git](https://github.com/devsparkle558/nick-ninja-400-platform.git)
+git clone [https://github.com/devsparkle558/Nick-Ninja-400-Offical-Website.git)
 
 # Enter the project directory
 cd nick-ninja-400-platform
